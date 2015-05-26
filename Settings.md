@@ -1,0 +1,1 @@
+These are the settings found withing the config file `(../plugins/CommandMobs/config.yml)`. 
