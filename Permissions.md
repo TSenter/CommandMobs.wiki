@@ -1,4 +1,4 @@
-Permissions are handled very differently in version 2.0 than they were in 1.x. For example, you now control what the permissions are, to make things as simple as possible. **Please note, **permissions are `"cmdmobs."` and whatever you have entered. For example, if you chose `make` as the permission for creating a mob, the permission you would need to add is `cmdmobs.make`.  
+Permissions are handled very differently in version 2.0 than they were in 1.x. For example, you now control what the permissions are, to make things as simple as possible. **Please note,** permissions are `"cmdmobs."` and whatever you have entered. For example, if you chose `make` as the permission for creating a mob, the permission you would need to add is `cmdmobs.make`.  
 
 
 | Permission | Description |
