@@ -3,7 +3,7 @@ The Customizer is a tool included in CommandMobs to allow for the customization 
 
 Tools
 -----
-[Info Book](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer#info-book)  
+[Info Book](#info-book)  
 [Renaming Tool](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer#Renaming-Tool)  
 [Commands](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer#Commands)  
 [Messages](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer#Messages)  
