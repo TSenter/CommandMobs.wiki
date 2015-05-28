@@ -3,13 +3,13 @@ The Customizer is a tool included in CommandMobs to allow for the customization 
 
 Tools
 -----
-[Info Book](Customizer/Info-Book)  
-[Renaming Tool](Renaming-Tool)  
-[Commands](Commands)  
-[Messages](Messages)  
-[Killability](Killability)  
-[Price](Price)  
-[Movement](Movement)  
+[Info Book](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer/Info-Book)  
+[Renaming Tool](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer/Renaming-Tool)  
+[Commands](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer/Commands)  
+[Messages](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer/Messages)  
+[Killability](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer/Killability)  
+[Price](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer/Price)  
+[Movement](https://github.com/ZonalYewHD/CommandMobs/wiki/Customizer/Movement)  
 
 
 Info Book
