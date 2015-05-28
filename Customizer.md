@@ -3,13 +3,13 @@ The Customizer is a tool included in CommandMobs to allow for the customization 
 
 Tools
 -----
-[Info Book](.../Info-Book)  
-[Renaming Tool](.../Renaming-Tool)  
-[Commands](.../Commands)  
-[Messages](.../Messages)  
-[Killability](.../Killability)  
-[Price](.../Price)  
-[Movement](.../Movement)  
+[Info Book](../Info-Book)  
+[Renaming Tool](../Renaming-Tool)  
+[Commands](../Commands)  
+[Messages](../Messages)  
+[Killability](../Killability)  
+[Price](../Price)  
+[Movement](../Movement)  
 
 
 Info Book
