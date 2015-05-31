@@ -10,7 +10,10 @@ These are the settings found within the config file `(../plugins/CommandMobs/con
 | `mobs.name-width` | The width of a name that will be shown before it is cut off | 16 |
 | `mobs.scroll-speed`\*\* | The speed at which a name (or part of one) scrolls, in seconds | 0.5 |
 | `mobs.scroll-length` | The number of characters a name will show, per scroll | 10 |
-| `mobs.hypolength-spaces` | See [Scrolling](Scrolling#length) | true |
+| `mobs.hypolength-spaces` | See [Scrolling](Scrolling#length). | true |
+| `mobs.death.remove` | Whether or not to remove the mob after it has died. Setting to `false` will only clutter your config and slow CommandMobs down | true |
+| `mobs.death.exp` | Whether or not to allow experience to drop on mob death | true |
+| `mobs.death.drops` | Whether or not to allow drops to drop on mob death | false |
 | `customizer` | The item type of the Customizer. A list can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)\*\*\* | compass |
 | `customizer-on-create` | Whether or not a player will receive a Customizer when they create a mob | true |
 | `use-price` | Whether or not the price feature should be used. If set to false, Vault does not need to be installed. | true |
