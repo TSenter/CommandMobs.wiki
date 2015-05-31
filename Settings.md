@@ -10,7 +10,7 @@ These are the settings found within the config file `(../plugins/CommandMobs/con
 | `mobs.name-width` | The width of a name that will be shown before it is cut off | 16 |
 | `mobs.scroll-speed`\*\* | The speed at which a name (or part of one) scrolls, in seconds | 0.5 |
 | `mobs.scroll-length` | The number of characters a name will show, per scroll | 10 |
-| `mobs.hypolength-spaces` | See (Scrolling)[aw] | true |
+| `mobs.hypolength-spaces` | See [Scrolling](Scrolling#length) | true |
 | `customizer` | The item type of the Customizer. A list can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)\*\*\* | compass |
 | `customizer-on-create` | Whether or not a player will receive a Customizer when they create a mob | true |
 | `use-price` | Whether or not the price feature should be used. If set to false, Vault does not need to be installed. | true |
