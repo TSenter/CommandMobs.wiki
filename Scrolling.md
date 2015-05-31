@@ -1,4 +1,4 @@
-Mob names can contain **scrolling**, which is where all or part of the name "scrolls", allowing for more text than normally allowed as the name for a mob. Scrolling is indicated with a `%s` in the name. This can be at the beginning, in which the whole name scrolls, or somewhere in the middle, for example `Arena: %sBlackwood Forest`. This would always show `Arena`, plus `Blackwood Forest`, with the [scroll length](Scrolling#length) of `Blackwood Forest`.  
+Mob names can contain **scrolling**, which is where all or part of the name "scrolls", allowing for more text than normally allowed as the name for a mob. Scrolling is indicated with a `%s` in the name. This can be at the beginning, in which the whole name scrolls, or somewhere in the middle, for example `Arena: %sBlackwood Forest`. This would always show `Arena:`, plus `Blackwood Forest`, with the [scroll length](Scrolling#length) of `Blackwood Forest`.  
 
 
 ## Length
