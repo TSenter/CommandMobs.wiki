@@ -1,0 +1,8 @@
+|        Feature        |                   Description                   |       Status        | Version |
+| --------------------- | ----------------------------------------------- | :-----------------: | :-----: |
+| `Multiple commands`   | Allow multiple commands per mob                 | Testing             | v2.0.0 |
+| `Price`               | Charge the player to use a mob                  | Testing             | v2.0.0 |
+| `Messages`            | Send messages to the player when they use a mob | Testing             | v2.0.0 |
+| `Toggleable movement` | Allows you to toggle movement for mobs          | Testing             | v2.0.0 |
+| `Different mob types` | Allows you to use mobs other than villagers     | Awaiting completion | v3.0.0 |
+| `No pushing mobs`     | Prevent mobs from being pushed around           | Awaiting completion | v3.0.0 |
