@@ -14,7 +14,7 @@ Tools
 
 Info Book
 ------
-The **Info Book** is a the first item found in the Customizer menu. It displays general traits of the mob, including UUID, the creator, and price.\* Shift left-clicking on the Info Book will remove the mob from CommandMobs memory.  
+The **Info Book** is the first item found in the Customizer menu. It displays general traits of the mob, including UUID, the creator, and price.\* Shift left-clicking on the Info Book will remove the mob from CommandMobs memory.  
 
 Renaming Tool
 -------
