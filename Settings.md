@@ -20,7 +20,7 @@ These are the settings found within the config file `(../plugins/CommandMobs/con
 | `enchantment-id` | Only change this if a custom enchantment plugin, or one that uses custom enchants, throws an error | 150 |  
   
   
-\* Allows color codes, as shown in the example. Also allows scrolling.
+\* Allows color codes, as shown in the example. Also allows [scrolling](Scrolling).
 
 \*\* Mob names with scrolling text update every 20 * speed ticks, so the lower the number, the faster the scroll. I realize that this is a little confusing, and am looking for a better solution.
 
