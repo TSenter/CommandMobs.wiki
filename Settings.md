@@ -9,6 +9,8 @@ These are the settings found within the config file `(../plugins/CommandMobs/con
 | `defaults.killable` | Whether or not a mob can be hurt (or killed), by default | false |
 | `mobs.name-width` | The width of a name that will be shown before it is cut off | 16 |
 | `mobs.scroll-speed`\*\* | The speed at which a name (or part of one) scrolls, in seconds | 0.5 |
+| `mobs.scroll-length` | The number of characters a name will show, per scroll | 10 |
+| `mobs.hypolength-spaces` | See (Scrolling)[aw] | true |
 | `customizer` | The item type of the Customizer. A list can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)\*\*\* | compass |
 | `customizer-on-create` | Whether or not a player will receive a Customizer when they create a mob | true |
 | `use-price` | Whether or not the price feature should be used. If set to false, Vault does not need to be installed. | true |
@@ -19,4 +21,4 @@ These are the settings found within the config file `(../plugins/CommandMobs/con
 
 \*\* Mob names with scrolling text update every 20 * speed ticks, so the lower the number, the faster the scroll. I realize that this is a little confusing, and am looking for a better solution.
 
-\*\*\* The item types listed also include some for items from 1.8, and will not work. Also, names are case-insensitive.
+\*\*\* The item types listed also include some for items from 1.8, and will not work. Also, names are case-insensitive, but must include underscores `_` if the listed name includes one.
