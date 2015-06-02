@@ -1,4 +1,4 @@
-The Customizer is a tool included in CommandMobs to allow for the customization of specific attributes. The Customizer has unlimited uses, and can be obtained through `/cmdmobs customizer` or `/cmdmobs customizer [player]`.  
+The Customizer is a tool included in CommandMobs to allow for the customization of specific attributes. The Customizer has unlimited uses, and can be obtained through `/cm customizer` or `/cm customizer [player]`.  
 
 
 Tools
