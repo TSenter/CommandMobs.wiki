@@ -34,4 +34,4 @@ Using a CommandMob is as simple as point and click. Literally, all you need to d
 
 You're Set!
 ------
-There's really not much to installing, creating, and using CommandMobs. I've striven to make it as simple and easy-to-use as possible, and I hope you all enjoy v2.0.0!
+There's really not much to installing, creating, and using CommandMobs. I've striven to make it as simple and easy-to-use as possible, and I hope you enjoy v2.0.0!
