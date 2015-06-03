@@ -3,4 +3,4 @@ The following table includes all of the known bugs inside of CommandMobs. To rep
 
 | Bug ID | Description | Issue | Status |
 | :----: | ----------- | :---: | ------ |
-|    1   | Back button does not work | [CM-1](../issues/1) | Awaiting completion |
+|    1   | Back button does not work | [CM-1](../issues/1) | Fixed |
