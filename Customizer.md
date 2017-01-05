@@ -50,7 +50,28 @@ The **Price** option is the diamond. This feature can be completely disabled in 
 
 Movement
 ------
-The **Movement** option is the only option on the second page, and, like the [Killability](#killability) option, is toggleable. It switches between `Can Move` and `Cannot Move`. If enabled (`Can Move`), the mob is free to walk around normally, and will move normally (i.e. villagers will flee from zombies, etc.). If disabled (`Cannot Move`), the mob will remain on their current position. However, they can be pushed (See the [To Do](to-do) page) by players and other mobs, so an enclosure is advised. Also, no matter the option, the mob can still look around normally.
+The **Movement** option, like the [Killability](#killability) option, is toggleable. It switches between `Can Move` and `Cannot Move`. If enabled (`Can Move`), the mob is free to walk around normally, and will move normally (i.e. villagers will flee from zombies, etc.). If disabled (`Cannot Move`), the mob will remain on their current position. However, they can be pushed (See the [To Do](to-do) page) by players and other mobs, so an enclosure is advised. Also, no matter the option, the mob can still look around normally.  
+
+
+Mob Type
+------
+The **Mob Type** option allows you to change the type of mob your CommandMob is. As of now, thirteen types of creatures are available. I may add more later, but hostile mobs pose a challenge of attacking a player. The available creature types are shown below, along with the ID that must be used in the command.  
+
+| Mob Type       | ID               |
+| :------------: | :--------------: |
+| Bat            | `bat`            |
+| Chicken        | `chicken`        |
+| Cow            | `cow`            |
+| Donkey         | `donkey`         |
+| Horse          | `horse`          |
+| Mule           | `mule`           |
+| Mooshroom      | `mushroom_cow`   |
+| Ocelot         | `ocelot`         |
+| Pig            | `pig`            |
+| Sheep          | `sheep`          |
+| Skeleton Horse | `skeleton_horse` |
+| Villager       | `villager`       |
+| Zombie Horse   | `zombie_horse`   |
 
 ***
 
