@@ -38,15 +38,15 @@ The **Price** option is the diamond. This feature can be completely disabled in 
 
 |      Click Type       | Price Change |
 | --------------------- | :----------: |
-| Left click            | +1           |
-| Shift left click      | +5           |
-| Drop (`Q` by default) | +25          |
 | Double click left     | +1000        |
+| Drop (`Q` by default) | +25          |
+| Shift left click      | +5           |
+| Left click            | +1           |
+| Middle click\*\*      | Reset to 0   |  
 | Right click           | -1           |
 | Shift right click     | -5           |
 | Control Drop          | -25          |
 | Number key (1-9)\*\*  | -1000        |
-| Middle click\*\*      | Reset to 0   |  
 
 Movement
 ------
