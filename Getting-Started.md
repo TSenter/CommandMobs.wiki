@@ -29,7 +29,7 @@ In order to create your first CommandMob, first insure that you have all of the 
 
 Using a CommandMob
 ------
-Using a CommandMob is as simple as point and click. Literally, all you need to do is look at the mob you want to use, and right click (assuming you have enough money to cover the [price](Customizer#price).  
+Using a CommandMob is as simple as point and click. Literally, all you need to do is look at the mob you want to use, and right click (assuming you have enough money to cover the [price](Customizer#price)).  
 
 
 You're Set!
