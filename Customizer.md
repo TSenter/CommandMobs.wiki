@@ -40,7 +40,7 @@ The **Price** option is the diamond. This feature can be completely disabled in 
 | --------------------- | :----------: |
 | Left click            | +1           |
 | Shift left click      | +5           |
-| Drop (`Q` be default) | +25          |
+| Drop (`Q` by default) | +25          |
 | Double click left     | +1000        |
 | Right click           | -1           |
 | Shift right click     | -5           |
@@ -54,12 +54,12 @@ The **Movement** option is the only option on the second page, and, like the [Ki
 
 ***
 
-    * The UUID, or universally unique identifier, is a bit of text that all mobs in Minecraft have. For
+    * The UUID, or universally unique identifier, is a bit of data that all entites in Minecraft have. For
     example, every player has a UUID, which is how Minecraft manages things like whitelist, even if you change
     your name. The UUID of a mob is how CommandMobs recognizes mobs. This ID can be used in certain permissions,
     if you wish to restrict mob access to certain mobs. The creator is the name of the person who used the
     "/cmdmobs new" command. This may display as "Unknown", since the UUID is stored, and CommandMobs may have an 
     issue retrieving the current name from Minecraft's database.  
     
-    ** The number keys is the top row of numbers on a standard keyboard. The middle click is the button which you
+    ** The number keys are the top row of numbers on a standard keyboard. The middle click is the button which you
     use as "select block". By default, this is the scroll wheel on PC mice, but will be different on Macs.
