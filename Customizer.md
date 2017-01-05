@@ -35,6 +35,7 @@ The **Killability** option is the dye shown on the first page of the menu. This 
 Price
 ------
 The **Price** option is the diamond. This feature can be completely disabled in the config under `settings.use-price`. If enabled, CommandMobs will utilize [Vault](http://dev.bukkit.org/bukkit-plugins/vault/) for the economy. If disabled, the price option can be modified, but will have no impact on gameplay, no matter the price. This is a very versatile option, and utilizes the many types of clicks an item can receive. See below for how to modify the price.  
+
 |      Click Type       | Price Change |
 | --------------------- | :----------: |
 | Left click            | +1           |
