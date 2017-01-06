@@ -10,6 +10,7 @@ Tools
 [Killability](#killability)  
 [Price](#price)  
 [Movement](#movement)  
+[Mob Type](#mob-type)
 
 
 Info Book
@@ -55,7 +56,7 @@ The **Movement** option, like the [Killability](#killability) option, is togglea
 
 Mob Type
 ------
-The **Mob Type** option allows you to change the type of mob your CommandMob is. As of now, thirteen types of creatures are available. I may add more later, but hostile mobs pose a challenge of attacking a player. The available creature types are shown below, along with the ID that must be used in the command.  
+The **Mob Type** option allows you to change the mob type of your CommandMob. As of now, thirteen types of creatures are available. I may add more later, but hostile mobs pose a challenge of attacking a player. The available creature types are shown below, along with the ID that must be used in the command.  
 
 | Mob Type       | ID               |
 | :------------: | :--------------: |
