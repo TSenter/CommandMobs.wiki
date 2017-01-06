@@ -8,3 +8,4 @@ The following table includes all of the known bugs inside of CommandMobs. To rep
 |    3   |  2.0.0  | 1.7.9  | [CM-3](../issues/3) | Resolved |
 |    4   |  2.1.0  | 1.11.2 | [CM-4](../issues/4) | Resolved |
 |    5   |  2.1.0  | 1.11.2 | [CM-5](../issues/5) | Resolved |
+|    6   |  2.1.0  | 1.11.2 | [CM-6](../issues/6) | Resolved |
