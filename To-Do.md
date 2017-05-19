@@ -8,3 +8,4 @@
 | `Different mob types` | Allows you to use mobs other than villagers     | Released            | v2.1.0  |
 | `No pushing mobs`     | Prevent mobs from being pushed around           | Released            | v2.1.0  |
 | `Mob customization`   | Change cat's fur, sheep's wool, etc.            | Awaiting completion | v2.2.0  |
+| `Conditionals`        | Commands will run only if conditions are met    | Awaiting completion | v2.2.0  |
