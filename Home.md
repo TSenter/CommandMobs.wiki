@@ -28,12 +28,12 @@ Permissions
 
 Creating a CommandMob
 ------
-In order to create your first CommandMob, first insure that you have all of the necessary permissions, or are an Op. After this, use the command `/cm new`, and a villager will spawn at your location, with the default settings (As of v2.0.0, only villagers may be used. By v2.1.0, other mobs *should* be added). If you did not receive a Customizer (compass by default), use `/cm customizer` or `/cm customizer [player]` to give you or `player` one. To begin customizing, simply right click on the CommandMob, let the menu build itself, and begin customizing! For more in-depth reading on using the Customizer, click [here](Customizer#info-book).  
+In order to create your first CommandMob, first insure that you have all of the necessary permissions, or are an Op. After this, use the command `/cm new`, and a villager will spawn at your location, with the default settings (As of v2.0.0, only villagers may be used. Other mobs are included in versions 2.1.0 and higher). If you did not receive a Customizer (stick by default), use `/cm customizer` or `/cm customizer [player]` to give you or `player` one. To begin customizing, simply right click on the CommandMob, let the menu build itself, and begin customizing! For more in-depth reading on using the Customizer, click [here](Customizer#info-book).  
 
 
 Using a CommandMob
 ------
-Using a CommandMob is as simple as point and click. Literally, all you need to do is look at the mob you want to use, and right click (assuming you have enough money to cover the [price](Customizer#price)).  
+Using a CommandMob is as simple as point and click. All a player does is look at the mob they want to use, and right click (assuming they have enough money to cover the [price](Customizer#price)).  
 
 
 You're Set!
