@@ -8,8 +8,9 @@
 | `Different mob types` | Allows you to use mobs other than villagers                      | Released            | v2.1.0  |
 | `No pushing mobs`     | Prevent mobs from being pushed around                            | Released            | v2.1.0  |
 | `Mob customization`   | Change cat's fur, sheep's wool, etc.                             | Awaiting release    | v2.2.0  |
-| `Mob inventory`       | Held item, armor, etc.                                           | Awaiting completion | v2.2.0  |
 | `Conditionals`        | Commands will run only if conditions are met                     | Awaiting completion | v2.2.0  |
 | `Mob resurrection`    | Allows you to create mobs with the same properties as other mobs | Awaiting completion | v2.2.0  |
 | `Mob cloning`         | Allows you to create multiple mobs at once with similar traits   | Awaiting completion | v2.2.0  |
 | `Variables`           | Additional variables, including those defined by the user        | Awaiting completion | v2.2.0  |
+| `Mob inventory`       | Held item, armor, etc.                                           | Awaiting completion | v2.3.0  |
+| `All mob types`       | Creepers, Endermen, wolves, etc.                                 | Awaiting completion | v2.3.0  |
