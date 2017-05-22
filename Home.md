@@ -1,6 +1,10 @@
 Welcome to CommandMobs! This guide will help you through the entire process of creating your very own CommandMobs!  
 
 
+Warning
+------
+Some of the pages on this Wiki may contain information on features that have not yet been released. As soon as a feature is stable, I add the information on that feature to the wiki. This allows you to see what's coming up and how it will work, and you can also familiarize yourself with the new features while you wait.
+
 Installation
 ------
 To **install** CommandMobs, first download the version for your server. Drag the file into your server's plugin folder (`../plugins`), reload or restart your server, and you're ready to go!  
@@ -19,7 +23,7 @@ Permissions
 | `customizer.self` | Allows the user to give themself a [Customizer](Customizer) | `customizer` |
 | `customizer.other` | Allows the user to give another player a [Customizer](Customizer) | `customizer.other` |  
 
-\* Please note that all of the permissions above proceed `cmdmobs.`, meaning, `create` is really `cmdmobs.create`  
+\* Please note that all of the permissions above proceed `cmdmobs.`, meaning, `create` is actually `cmdmobs.create`  
 
 
 Creating a CommandMob
