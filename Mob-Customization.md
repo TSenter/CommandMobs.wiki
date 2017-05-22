@@ -38,6 +38,7 @@ This option applies only to the Ocelot mob. There are 4 different styles of cat 
 Horse Coats
 -----
 This option applies only to the Horse mob. There are two sets of options, Color and Style. These options are independent of each other. All combinations can be found [here](http://minecraft.gamepedia.com/Horse#Appearance).  
+
 **Colors**
 * White (solid white)
 * Creamy (tan/brown mixture)
