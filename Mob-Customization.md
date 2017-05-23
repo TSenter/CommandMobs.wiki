@@ -39,7 +39,7 @@ Horse Coats
 -----
 This option applies only to the Horse mob. There are two sets of options, Color and Style. These options are independent of each other. All combinations can be found [here](http://minecraft.gamepedia.com/Horse#Appearance).  
 
-**Colors**
+### Colors
 * White (solid white)
 * Creamy (tan/brown mixture)
 * Chestnut (reddish-brown with lighter patch on back)
@@ -48,7 +48,7 @@ This option applies only to the Horse mob. There are two sets of options, Color 
 * Gray (speckled white and gray with dark gray belly)
 * Dark Brown (darker variation of brown)  
 
-**Styles**
+### Styles
 * White (white stripe down the forehead, half cannons)
 * Whitefield (large patches of white over entire body)
 * White Dots (small patches of white over back and head)
