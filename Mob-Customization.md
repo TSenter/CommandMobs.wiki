@@ -3,14 +3,14 @@ Some mobs have additional traits that can be customized past the "generic" prope
 
 Traits
 -----
-[Babies](#babies)  
+[Baby](#baby)  
 [Cat Fur](#cat-fur)  
 [Horse Coats](#horse-coats)  
 [Sheep Wool](#sheep-wool)  
 [Villager Professions](#villager-professions)  
 
 
-Babies
+Baby
 -----
 Most passive mobs have a "baby" form, which is essentially a smaller version of itself. The "Baby" option is the third option on the second page of the [Customizer](../Customizer). When a mob is made into the baby or adult version of itself, it keeps any other traits listed on this page. All mobs that have a baby form are listed below:
 * [Chicken](http://minecraft.gamepedia.com/Chicken)
