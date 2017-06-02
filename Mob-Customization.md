@@ -7,6 +7,7 @@ Traits
 [Cat Fur](#cat-fur)  
 [Horse Coats](#horse-coats)  
 [Sheep Wool](#sheep-wool)  
+[Sounds](#sounds)  
 [Villager Professions](#villager-professions)  
 
 
@@ -74,6 +75,11 @@ This option applies only to the Sheep mob. This option changes the color of the 
 * Green
 * Red
 * Black
+
+
+Sounds
+-----
+This option applies to all mob types. If a player clicks on a mob, and meets all requirements (including affording the price), a sound will be played to the player. This is especially useful if a custom resource pack is used, as "dialogue" can be created by using voice recordings and overwriting unused sounds. All available sounds can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html).  
 
 
 Villager Professions
